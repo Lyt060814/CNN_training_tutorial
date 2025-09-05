@@ -37,16 +37,21 @@ CNN_training_tutorial/
    pip install brokenaxes
    ```
 
-2. **Run the Tutorial**
+2. **Generate Data Files**
+   - The large .h5 files are not included in the repository due to GitHub's file size limits
+   - Run the notebook cells to generate these files from the CSV datasets
+   - The notebook will automatically create `1.h5`, `2.h5`, and `3.h5` files during execution
+
+3. **Run the Tutorial**
    - Open `CNN model training.ipynb`
    - Follow the steps in the notebook to execute the code
 
-3. **Basic Usage Flow**
-   - Upload and load data
-   - Preprocess data
+4. **Basic Usage Flow**
+   - Upload and load data (generates `1.h5`)
+   - Preprocess data (generates `2.h5`)
    - Define model architecture
    - Train the model
-   - Test model performance
+   - Test model performance (generates `3.h5`)
 
 ## Main Classes and Methods
 
